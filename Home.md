@@ -30,10 +30,25 @@ git init
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/git-init.png)
 
-* Let's create a sample file and add it to our repo. This means our file will reside in staging area.
+* Let's create a sample file and add it. This means our file will reside in the staging area.
 
 ```
 git add swe573-week1.txt
 ```
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/git-add.png)
+
+* Now all we have to do is to commit. But we will get a fail message because of not having some user configuration.
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/git-commit-failure.png)
+
+* We should first define `user.email` and `user.name` variables. After that, we can commit our file.
+
+```
+git config --global user.email "ramazankilimci@gmail.com"
+git config --global user.name "Ramazan Kilimci"
+
+git commit swe573-week1.txt -m "First commit"
+```
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/git-commit-success.png)
