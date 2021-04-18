@@ -14,6 +14,7 @@ Git is a version control system that helps developers to work in parallel. It tr
 
 We will touch on some of the important commands below.
 
+
 * Check the git version using the below command.
 
 ```
@@ -57,4 +58,15 @@ git commit swe573-week1.txt -m "First commit"
 
 Wikidata acts as a hub of information for both humans and devices around the internet. It does not require any payment. All of the power comes from the community who helps to develop the platform. It supports multiple languages. If data is written in one language, it will be available for other languages immediately.
 
-Wikidata provides structured data to Wikimedia projects and other third parties to understand and process the data easily. Anybody in the world can use its application programming interface. It keeps all of the information as items. This each item has property and value.
+Wikidata provides structured data to Wikimedia projects and other third parties to understand and process the data easily. Anybody in the world can use its application programming interface. It keeps all of the information as items. Each item has property and value.
+
+
+## Requirements
+
+1) User shall be able to register using an email address.
+2) User shall be able to login using email address and password.
+3) User shall be able to search using search bar.
+4) The system shall have search bar.
+5) The system shall have advanced search option.
+6) User shall be able to filter the search by year.
+
