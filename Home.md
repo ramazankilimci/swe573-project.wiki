@@ -61,12 +61,5 @@ Wikidata acts as a hub of information for both humans and devices around the int
 Wikidata provides structured data to Wikimedia projects and other third parties to understand and process the data easily. Anybody in the world can use its application programming interface. It keeps all of the information as items. Each item has property and value.
 
 
-## Requirements
-
-1) User shall be able to register using an email address.
-2) User shall be able to login using email address and password.
-3) User shall be able to search using search bar.
-4) The system shall have search bar.
-5) The system shall have advanced search option.
-6) User shall be able to filter the search by year.
+[Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/Requirements-Elicitation)
 
