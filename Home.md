@@ -10,4 +10,8 @@ Welcome to the swe573-project wiki!
 | Week 1 | Documenting Wikidata | 30 mins | Documenting Wikidata |
 
 ## What is Git?
-Git is a version control system that helps developers to work in parallel. It tracks all of the changes made by developers. So that reverting back or merging couple of changes made by different people becomes an easy job.
+Git is a version control system that helps developers to work in parallel. It tracks all of the changes made by developers. So that reverting or merging a couple of changes made by different people becomes an easy job. Git also has another advantage. It allows you to keep a local copy of the codebase. After one made changes to your own local repository, then you can push your changes to a remote directory.
+
+We will touch on some of the important commands below.
+
+`git --version`
