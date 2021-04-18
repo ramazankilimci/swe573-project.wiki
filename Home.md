@@ -1,16 +1,8 @@
-Welcome to the swe573-project wiki!
+Welcome to my swe573-project page. You can visit the below pages to get more information.
 
-## Task Management
+1. [Task Management](https://github.com/ramazankilimci/swe573-project/wiki/1.-Task-Management)
 
-| Week | Task | Duration | Type of Work |
-| ----------- | ----------- | ----------- | ----------- |
-| Week 1 | Researching Git | 120 mins | Article reading and tutorial watching |
-| Week 1 | Documenting Git | 30 mins | Documenting Git |
-| Week 1 | Researching Wikidata | 60 mins | Article reading |
-| Week 1 | Documenting Wikidata | 30 mins | Documenting Wikidata |
+2. [Project Research](https://github.com/ramazankilimci/swe573-project/wiki/2.-Project-Research)
 
-
-## [Project Research](https://github.com/ramazankilimci/swe573-project/wiki/2.-Project-Research)
-
-## [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/Requirements-Elicitation)
+3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/Requirements-Elicitation)
 
