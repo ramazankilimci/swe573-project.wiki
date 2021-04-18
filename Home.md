@@ -4,5 +4,5 @@ Welcome to my swe573-project page. You can visit the below pages to get more inf
 
 2. [Project Research](https://github.com/ramazankilimci/swe573-project/wiki/2.-Project-Research)
 
-3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/Requirements-Elicitation)
+3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/3.-Requirements-Elicitation)
 
