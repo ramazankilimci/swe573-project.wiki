@@ -22,3 +22,18 @@ git --version
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/git-version.png)
 
+* You can initialize your repo using the below command.
+
+```
+git init
+```
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/git-init.png)
+
+* Let's create a sample file and add it to our repo. This means our file will reside in staging area.
+
+```
+git add swe573-week1.txt
+```
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/git-add.png)
