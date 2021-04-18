@@ -15,3 +15,5 @@ Git is a version control system that helps developers to work in parallel. It tr
 We will touch on some of the important commands below.
 
 `git --version`
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/git-version.png)
