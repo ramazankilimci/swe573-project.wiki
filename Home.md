@@ -52,3 +52,6 @@ git commit swe573-week1.txt -m "First commit"
 ```
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/git-commit-success.png)
+
+## What is Wikidata?
+
