@@ -17,3 +17,7 @@ For more information about PubMed, PubMed Central and MEDLINE : [Differences bet
 In the first screenshot, we directly made our search using PubMed Website. I tried to find the most recent documents regarding **Post Traumatic Stress Disorder**. Here we that the most recent **PMID** is **33892743**.
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-Website-Search.png)
+
+Then I used Postman to search Entrez API. To get the same results, parameters have been shown in yellow: **db, term, and pubdate**. I like json format so I used **retmode** parameter to get it.
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-API-Search.png)
