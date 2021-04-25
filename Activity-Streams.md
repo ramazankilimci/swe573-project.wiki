@@ -13,3 +13,9 @@
 3. **Object:** Defines on which the action was taken. This is an **optional** field.  
 4. **Target:** Defines to which the action was taken. This is an **optional** field.  
 
+Let's consider the example we have given above and define the components.
+
+<pre>
+Mine<b>(Actor)</b> uploaded<b>(Verb)</b> a new photo<b>(Object)</b> to her space<b>(Target)</b>.
+</pre>
+
