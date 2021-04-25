@@ -15,3 +15,5 @@ For more information about PubMed, PubMed Central and MEDLINE : [Differences bet
 ### 1) Searching PubMed Database
 
 In the first screenshot, we directly made our search using PubMed Website. I tried to find the most recent documents regarding **Post Traumatic Stress Disorder**. Here we that the most recent **PMID** is **33892743**.
+
+![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-Website-Search.png)
