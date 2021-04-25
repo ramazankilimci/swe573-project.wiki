@@ -8,7 +8,8 @@
 
 **Activity Streams** has four main components. Below I tried to explain them.
 
-**Actor:** Defines who took the action. An activity **must** always have this object.  
-**Verb:** Defines what action was taken. An activity **must** always have this object.  
-**Object:** Defines on which the action was taken. This is an **optional** field.  
-**Target:**
+1. **Actor:** Defines who took the action. An activity **must** always have this object.  
+2. **Verb:** Defines what action was taken. An activity **must** always have this object.  
+3. **Object:** Defines on which the action was taken. This is an **optional** field.  
+4. **Target:** Defines to which the action was taken. This is an **optional** field.  
+
