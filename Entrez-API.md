@@ -18,6 +18,6 @@ In the first screenshot, we directly made our search using PubMed Website. I tri
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-Website-Search.png)
 
-Then I used Postman to search Entrez API. To get the same results, parameters have been shown in yellow: **db, term, and pubdate**. I like json format so I used **retmode** parameter to get it.
+Then I used Postman to search Entrez API. To get the same results, parameters have been shown in yellow: **db, term, and pubdate**. I like json format so I used **retmode** parameter to get it. Not it can be seen that we got the same **PMID** in green.
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-API-Search.png)
