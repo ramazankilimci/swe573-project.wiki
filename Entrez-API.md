@@ -14,10 +14,14 @@ For more information about PubMed, PubMed Central and MEDLINE : [Differences bet
 
 ### 1) Searching PubMed Database
 
+```
+Base URL: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi
+```
+
 In the first screenshot, we directly made our search using PubMed Website. I tried to find the most recent documents regarding **Post Traumatic Stress Disorder**. Here we that the most recent **PMID** is **33892743**.
 
 ```
-URL : https://pubmed.ncbi.nlm.nih.gov/?term=post+traumatic+stress+disorder&sort=date
+URL: https://pubmed.ncbi.nlm.nih.gov/?term=post+traumatic+stress+disorder&sort=date
 ```
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-Website-Search.png)
@@ -29,3 +33,5 @@ URL : https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=
 ```
 
 ![](https://github.com/ramazankilimci/swe573-project/blob/main/PubMed/PubMed-API-Search.png)
+
+**For more information:** [**Entrez API ESearch**](https://www.ncbi.nlm.nih.gov/books/NBK25499/#chapter4.ESearch)
