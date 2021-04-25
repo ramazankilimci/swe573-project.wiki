@@ -6,11 +6,10 @@ For more information : [Entrez API Usage Guidelines and Requirements](https://ww
 
 ## What is PubMed?
 
-PubMed provides information regarding Biomedical and Life Sciences since 1996. You can search and get the citations and abstracts from its database which has more than 32 million records. It does not keep the full text of articles. You can get links to a full-text article within NCBI or third parties. There are subset databases within PubMed which are PubMed Central(PMC) and MEDLINE. PMC provides full-text journal articles since 2000. MEDLINE is being used since the 1960s. Articles in the MEDLINE database are selected by the special committee according to its uniqueness, importance and of course scientific content.
+PubMed provides information regarding Biomedical and Life Sciences since 1996. You can search and get the citations and abstracts from its database which has more than 32 million records. It does not keep the full text of articles. You can get links to a full-text article within NCBI or third parties. There are subset databases within PubMed which are PubMed Central(PMC) and MEDLINE. PMC provides full-text journal articles since 2000. MEDLINE is being used since the 1960s. Articles in the MEDLINE database are selected by the special committee according to their uniqueness, importance, and of course scientific content. We will now dive into the usage of Entrez API.
 
 For more information about PubMed, PubMed Central and MEDLINE : [Differences between PubMed, PMC and MEDLINE](https://www.nlm.nih.gov/bsd/difference.html)
 
-### What is the difference between PubMed and PubMed Central?
+## Sample Queries
 
-PubMed is a database of citations and abstracts. PMC is an electronic archive of full-text journal articles, offering free access to its contents.
-
+### 1) Searching
