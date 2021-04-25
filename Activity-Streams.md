@@ -1,0 +1,1 @@
+I will briefly talk about Activity Streams.
