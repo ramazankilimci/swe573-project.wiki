@@ -19,3 +19,16 @@ Let's consider the example we have given above and define the components.
 Mine<b>(Actor)</b> uploaded<b>(Verb)</b> a new photo<b>(Object)</b> to her space<b>(Target)</b>.
 </pre>
 
+Let's see an example in JSON format. Expresses the statement 'http://www.test.example/martin' created 'http://example.org/foo.jpg'. No additional detail is given.
+
+This example directly was taken from [https://www.w3.org/TR/activitystreams-core/#example-1](https://www.w3.org/TR/activitystreams-core/#example-1). Please visit here for more details.
+
+```
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "summary": "Martin created an image",
+  "type": "Create",
+  "actor": "http://www.test.example/martin",
+  "object": "http://example.org/foo.jpg"
+}
+```
