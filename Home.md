@@ -10,7 +10,7 @@ Welcome to my swe573-project page. You can visit the below pages to get more inf
 
 4. [Project Research (Activity Streams)](https://github.com/ramazankilimci/swe573-project/wiki/Activity-Streams)
 
-3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/3.-Requirements-Elicitation)
+3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/5.-Requirements-Elicitation)
 
-4. [Requirements Validation](https://github.com/ramazankilimci/swe573-project/wiki/4.-Requirements-Validation)
+4. [Requirements Validation](https://github.com/ramazankilimci/swe573-project/wiki/6.-Requirements-Validation)
 
