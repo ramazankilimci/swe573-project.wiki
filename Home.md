@@ -10,7 +10,14 @@ Welcome to my swe573-project page. You can visit the below pages to get more inf
 
 4. [Project Research (Activity Streams)](https://github.com/ramazankilimci/swe573-project/wiki/Activity-Streams)
 
-3. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/5.-Requirements-Elicitation)
+5. [Requirements Elicitation](https://github.com/ramazankilimci/swe573-project/wiki/5.-Requirements-Elicitation)
 
-4. [Requirements Validation](https://github.com/ramazankilimci/swe573-project/wiki/6.-Requirements-Validation)
+6. [Requirements Validation](https://github.com/ramazankilimci/swe573-project/wiki/6.-Requirements-Validation)
 
+7. [UML Class Diagram](https://github.com/ramazankilimci/swe573-project/wiki/7.-UML-Class-Diagram)
+
+8. [Use Case Diagrams](https://github.com/ramazankilimci/swe573-project/wiki/8.-Use-Case-Diagrams)
+
+9. [Sequence Diagrams](https://github.com/ramazankilimci/swe573-project/wiki/9.-Sequence-Diagrams)
+
+10. [Project Plan](https://github.com/ramazankilimci/swe573-project/wiki/10.-Project-Plan)
